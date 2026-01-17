@@ -6,6 +6,7 @@ Mes reperes
 Titres:
 çà fait mal
 du ferme
+immortel
 
 Album:
 Aller retour
@@ -13,6 +14,3 @@ Aller retour
 Titres:
 partout pareil
 ma tabatiere
-blabla
-
-ici j'ajoute un petit texte
